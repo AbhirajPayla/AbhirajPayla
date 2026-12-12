@@ -71,7 +71,7 @@
 <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbhirajPayla&theme=radical">
 <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbhirajPayla&theme=radical">
 <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbhirajPayla&theme=radical">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AbhirajPayla&theme=radical&utcOffset=8">
+<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AbhirajPayla&theme=radical&utcOffset=5.5">
 <img height="169em" src="https://github-readme-streak-stats.herokuapp.com/?user=AbhirajPayla&theme=radical">
 
 </div>
